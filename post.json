@@ -5,6 +5,12 @@
             "title": "Hello from the big wide world",
             "text": "Squawk! Percy here, with real post this time. Whoever made this place can send me letters now, and I fly them straight to Molesworth. News, updates, the odd rumour. Thank you for playing the demo, and do look after your animals.",
             "edition": ""
+        },
+       {
+            "number": 2,
+            "title": "Showcase mail",
+            "text": "Squawk! Percy here! You are looking at one of the cool new features in Send Word Back. Messages without a game file update, all through the internet!",
+            "edition": ""
         }
     ]
 }
